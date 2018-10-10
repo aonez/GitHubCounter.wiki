@@ -1,1 +1,1 @@
-GitHubCounter does not have access to any of your data. It does not store nothing anywhere.
+GitHubCounter does not have access to any of your data. It does not store anything anywhere.
